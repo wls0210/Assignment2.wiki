@@ -75,3 +75,5 @@ int tm_isdst - 서머타임 설정 여부
 
 4. 각주
 ISO/IEC 9899:1999 specification》 (PDF). p. 351, § 7.32.2. 
+
+<출처> https://ko.wikipedia.org/wiki/C_%EB%82%A0%EC%A7%9C%EC%99%80_%EC%8B%9C%EA%B0%84_%ED%95%A8%EC%88%98
